@@ -1,0 +1,108 @@
+.backgroundGlow {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.orb {
+    position: absolute;
+    filter: blur(60px);
+    opacity: 0.85;
+    mix-blend-mode: screen;
+    animation: drift ease-in-out infinite, morph ease-in-out infinite;
+}
+
+.orb1 {
+    width: 480px;
+    height: 420px;
+    top: -10%;
+    left: -10%;
+    background: radial-gradient(circle, rgba(250, 204, 21, 0.9) 0%, transparent 70%);
+    animation-duration: 18s, 12s;
+}
+
+.orb2 {
+    width: 520px;
+    height: 460px;
+    bottom: -15%;
+    right: -10%;
+    background: radial-gradient(circle, rgba(56, 189, 248, 0.85) 0%, transparent 70%);
+    animation-duration: 22s, 15s;
+    animation-delay: -6s, -4s;
+}
+
+.orb3 {
+    width: 400px;
+    height: 360px;
+    top: 35%;
+    left: 55%;
+    background: radial-gradient(circle, rgba(163, 230, 53, 0.85) 0%, transparent 70%);
+    animation-duration: 16s, 10s;
+    animation-delay: -10s, -2s;
+}
+
+.orb4 {
+    width: 440px;
+    height: 380px;
+    top: 60%;
+    left: 5%;
+    background: radial-gradient(circle, rgba(244, 114, 182, 0.85) 0%, transparent 70%);
+    animation-duration: 20s, 13s;
+    animation-delay: -3s, -7s;
+}
+
+.orb5 {
+    width: 360px;
+    height: 320px;
+    top: -5%;
+    right: 15%;
+    background: radial-gradient(circle, rgba(251, 146, 60, 0.85) 0%, transparent 70%);
+    animation-duration: 24s, 11s;
+    animation-delay: -14s, -5s;
+}
+
+@keyframes drift {
+    0% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(120px, -80px) scale(1.25) rotate(15deg);
+    }
+
+    50% {
+        transform: translate(-60px, 100px) scale(0.9) rotate(-10deg);
+    }
+
+    75% {
+        transform: translate(-100px, -60px) scale(1.15) rotate(8deg);
+    }
+
+    100% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+}
+
+@keyframes morph {
+    0% {
+        border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+    }
+
+    25% {
+        border-radius: 65% 35% 40% 60% / 55% 65% 35% 45%;
+    }
+
+    50% {
+        border-radius: 35% 65% 55% 45% / 40% 55% 45% 60%;
+    }
+
+    75% {
+        border-radius: 58% 42% 45% 55% / 60% 35% 65% 40%;
+    }
+
+    100% {
+        border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+    }
+}
